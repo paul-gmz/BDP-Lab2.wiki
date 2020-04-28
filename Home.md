@@ -3,7 +3,7 @@
 
 Apache Spark is a unified analytics engine for big data processing. In this Lab, we find Facebook mutual friends using Spark. At first, I take the input, create key value pairs and use groupByKey to create a input group of 0>[1,2,3,4,5], 1>[0,2,3] etc. In the map phase, I find mutual friends of two people and group them based on the mutual pair key and eventually reduce them to get the mutual friends list.
 * The overall Map-Reduce diagram
-![](https://github.com/paul-gmz/BDP-Lab2/blob/master/Documentation/mapReduceDiagram.jpg) 
+![MapReduceDiagram](https://github.com/paul-gmz/BDP-Lab2/blob/master/Documentation/mapReduceDiagram.jpg) 
 
 ### Input
 * At first, I read the input line by line and created key value pairs and executed groupByKey to produce an input group that represents user and all his/her friends. Below is a snippet of the input, which I read line by line to get 0 > [1,2,3,4,5 ....], 1 >[0,2,3,.....] etc.
